@@ -168,20 +168,7 @@ eas build --platform android
 
 ---
 
-## 📸 Screenshots
 
-Add screenshots of your application here.
-
-Example:
-
-- Login Screen
-- Register Screen
-- Home Screen
-- Add Journal Screen
-- Journal Details Screen
-- Profile Screen
-
----
 
 ## 📦 Android Build
 
